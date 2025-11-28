@@ -1,0 +1,68 @@
+@import '@/styles/colors';
+
+.expertise {
+  padding: 88px 20px;
+}
+
+.wrapper {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+
+  h3 {
+    font-family: var(--font-jet-brains-mono);
+    color: $grey;
+    font-size: 18px;
+    margin-top: 32px;
+    margin-bottom: 12px;
+    font-weight: 500;
+  }
+
+  h2 {
+    font-size: 40px;
+    font-weight: 500;
+    margin-bottom: 64px;
+    text-align: center;
+  }
+}
+
+.blocks {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+
+  .block {
+    max-width: 264px;
+    border-left: 1px solid $black;
+    border-right: 1px solid $black;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px 24px 12px;
+    box-sizing: border-box;
+  }
+
+  .circle {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: 3px solid $black;
+    margin-bottom: 28px;
+  }
+
+  .blockTitle {
+    font-size: 24px;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 16px;
+    line-height: 32px;
+  }
+
+  p {
+    font-size: 16px;
+    font-weight: 500;
+    color: $grey;
+    line-height: 24px;
+  }
+}

@@ -1,0 +1,119 @@
+@import '@/styles/colors';
+@import '@/styles/device';
+
+.menuContainer {
+  position: fixed;
+  display: none;
+  height: 65px;
+  min-height: 65px;
+  max-height: 65px;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  border-bottom: 1px solid $grey60;
+  box-shadow: 0 2px 20px 0 $grey70;
+  background-color: $white;
+  @include devices(mobile) {
+    display: flex;
+  }
+  @include devices(planshet) {
+    display: flex;
+  }
+  z-index: 100;
+}
+
+.logo {
+  font-family: var(--font-inter);
+  font-size: 24px;
+  font-weight: 700;
+
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  svg {
+    width: 75px;
+    height: 75px;
+  }
+}
+
+.wrapIcon {
+  border: none;
+  cursor: pointer;
+  user-select: none;
+  background-color: white;
+}
+
+.sidebar {
+  top: 0;
+  left: -100vw;
+  bottom: 0;
+  z-index: 200000;
+  width: 100vw;
+  display: none;
+  height: 100vh;
+  position: fixed;
+  transition: 500ms all;
+  flex-direction: column;
+  transform: translateX(-100%);
+  overflow: hidden;
+  border-bottom: 1px solid rgba(22, 22, 22, 0.08);
+  box-shadow: 0 3px 20px rgba(0, 0, 0, 0.06);
+  @include devices(planshet) {
+    display: flex;
+  }
+  @include devices(mobile) {
+    display: flex;
+  }
+}
+
+.transform {
+  left: 0;
+  transform: translateX(0) !important;
+}
+
+.header {
+  height: 65px;
+  min-height: 65px;
+  max-height: 65px;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  border-bottom: 1px solid $grey60;
+  box-shadow: 0 2px 20px 0 $grey70;
+}
+
+.subheader {
+  background-color: white;
+  height: 100%;
+  padding: 24px;
+  display: flex;
+  gap: 32px;
+  flex-direction: column;
+}
+
+.link {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.login {
+  display: flex;
+  height: 44px;
+  width: 121px;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  background-color: $black;
+  color: $white;
+  border-radius: 99px;
+  font-size: 20px;
+  font-weight: 600;
+
+  &:hover {
+    cursor: pointer;
+  }
+}

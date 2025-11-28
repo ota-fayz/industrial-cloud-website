@@ -1,0 +1,74 @@
+@import '@/styles/colors';
+@import '@/styles/device';
+
+.section {
+  margin-bottom: 88px;
+  z-index: 2;
+}
+
+.info {
+  font-size: 18px;
+  font-weight: 500;
+  color: $grey;
+  margin-left: 41px;
+  font-family: var(--font-jet-brains-mono);
+  margin-bottom: 8px;
+}
+
+.products {
+  background-color: $black;
+  margin: 0 16px;
+  border-radius: 16px;
+  padding: 32px 24px;
+}
+
+.title {
+  color: $white;
+  font-size: 40px;
+  font-weight: 500;
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  border-radius: 7px;
+  border: 1px solid $grey30;
+  max-width: 373px;
+  width: 100%;
+
+  &:hover {
+    cursor: pointer;
+    box-shadow: 0 0 15px 0 $white10;
+  }
+
+  .image {
+    border-top-left-radius: 7px;
+    border-top-right-radius: 7px;
+  }
+
+  .information {
+    padding: 24px;
+
+    .title {
+      font-size: 24px;
+      font-weight: 600;
+      color: $white;
+      margin-bottom: 22px;
+      line-height: 36px;
+    }
+
+    .text {
+      color: $grey50;
+      font-size: 32px;
+      font-weight: 500;
+      line-height: 36px;
+      margin-top: auto;
+    }
+  }
+}
